@@ -1,0 +1,21 @@
+from enum import Enum
+
+
+class TypeEntitiesEnum(str, Enum):
+    """Énumération des types d'entités du jeu"""
+
+    DRAGON = "DRAGON"
+    DRAGONNET = "DRAGONNET"
+    DRAGON_MOYEN = "DRAGON_MOYEN"
+    DRAGON_GEANT = "DRAGON_GEANT"
+    VOLCANO = "VOLCANO"
+    TORNADO = "TORNADO"
+    TOWER = "TOWER"
+    ISLAND_OF_LIFE = "ISLAND_OF_LIFE"
+    TREASURE = "TREASURE"
+    BASE = "BASE"
+    EFFECT_ZONE = "EFFECT_ZONE"
+    BAD_EFFECT_ZONE = "BAD_EFFECT_ZONE"
+    GOOD_EFFECT_ZONE = "GOOD_EFFECT_ZONE"
+    PLAYER_EFFECT_ZONE = "PLAYER_EFFECT_ZONE"
+    OBSTACLE = "OBSTACLE"
